@@ -1,0 +1,99 @@
+# --- Python basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Packaging / builds ---
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+*.manifest
+*.spec        # PyInstaller spec files (often contain paths)
+*.app
+*.dmg
+*.pkg
+*.exe
+*.msi
+
+# --- Tests / coverage / tooling caches ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.cache/
+
+# --- IDE / OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- Jupyter ---
+.ipynb_checkpoints
+
+# --- Logs & temp ---
+logs/
+*.log
+tmp/
+temp/
+*.md
+
+# --- App data (keep samples only) ---
+*.db
+*.sqlite
+*.sqlite3
+data/**/*.db
+data/private/
+!data/sample_*.db   # allow only anonymized sample DBs
+
+# --- Secrets & keys (security-first!) ---
+.env
+.env.*
+.envrc
+*.env
+secrets/
+private/
+*.secret.*
+*.token
+*.pem
+*.key
+*.pass
+*.crt
+*.cer
+*.p12
+*.pfx
+*.der
+*.jks
+*.keystore
+*.gpg
+*.asc
+*.agekey
+*.enc
+salt.bin
+key.bin
+secret.key
+config.local.*
+credentials.*
