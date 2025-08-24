@@ -59,7 +59,6 @@ logs/
 *.log
 tmp/
 temp/
-*.md
 
 # --- App data (keep samples only) ---
 *.db
