@@ -5,7 +5,10 @@
     "length": 32,
     "salt_length": 16,
     "hkdf_hash": "sha256",
+    "enc_info": "encryption",
+    "ver_info": "verification",
+    "scheme_version": "1",
     "verifier_info": "verification",
-    "verifier": "verify",
+    "verifier_tag": "<BASE64_HMAC>",
     "created_at": "2025-08-11T18:00:00Z"
 }
