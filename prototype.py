@@ -12,13 +12,13 @@ import time
 
 def master_password_verifier(master: str, salt: bytes, key_path: str) -> None:
     """Derive a key from the master password and salt."""
-    root_key = PBKDF2HMAC(
-        algorithm=hashes.SHA256,
+    kdf = PBKDF2HMAC(
+        algorithm=hashes.SHA256(),
         length=32,
         salt=salt,
-        iterations=200000
+        iterations=200_000
     )
-    root_key.derive(master.encode)
+    root_key = kdf.derive(master.encode())
 
     encryption_key = HKDF(
         algorithm=hashes.SHA256(),
@@ -33,9 +33,6 @@ def master_password_verifier(master: str, salt: bytes, key_path: str) -> None:
         salt=None,
         info=b"verification"
     ).derive(root_key)
-    
-    with open(key_path, 'wb') as file:
-        file.write(atomic_write_json())
 
     return verification_key
 
@@ -94,8 +91,3 @@ def compute_delay(attempts: int) -> int:
     return fail_delay
 
 time.sleep(compute_delay())
-
-
-
-
-
